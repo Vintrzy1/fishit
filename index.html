@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish It! Legendary Giveaway!</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Poppins font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Poppins font to the whole page */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Bubble animation effect */
+        @keyframes bubbles {
+            0% { transform: translateY(0); opacity: 0; }
+            10% { opacity: 0.7; }
+            90% { opacity: 0.7; }
+            100% { transform: translateY(-100vh); opacity: 0; }
+        }
+        .bubble {
+            position: absolute;
+            bottom: -50px;
+            background: rgba(56, 189, 248, 0.2); /* Transparent Cyan bubbles */
+            border-radius: 50%;
+            animation: bubbles 15s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 leading-relaxed">
+
+    <!-- Bubble background -->
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div class="bubble" style="width: 20px; height: 20px; left: 10%; animation-duration: 10s;"></div>
+        <div class="bubble" style="width: 30px; height: 30px; left: 30%; animation-duration: 12s; animation-delay: 2s;"></div>
+        <div class="bubble" style="width: 15px; height: 15px; left: 50%; animation-duration: 8s; animation-delay: 5s;"></div>
+        <div class="bubble" style="width: 25px; height: 25px; left: 70%; animation-duration: 14s; animation-delay: 3s;"></div>
+        <div class="bubble" style="width: 35px; height: 35px; left: 90%; animation-duration: 11s; animation-delay: 1s;"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto my-8 p-0 bg-gray-800 rounded-xl shadow-2xl shadow-cyan-500/20 overflow-hidden border border-gray-700">
+
+        <!-- Header -->
+        <header class="p-8 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold flex items-center justify-center gap-3 text-cyan-400">
+                <!-- Fish Icon SVG -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-10 h-10">
+                    <path d="M14.63 3.32C13.2 2.47 11.4 2 9.5 2 4.25 2 0 6.25 0 11.5S4.25 21 9.5 21c2.14 0 4.12-.56 5.81-1.52l.22-.11c.08-.04.16-.07.24-.11.4-.2.78-.43 1.14-.68.14-.1.28-.2.42-.31l.07-.06c.26-.2.5-.42.73-.65.23-.23.45-.48.66-.73.2-.25.38-.51.55-.78.17-.27.33-.55.48-.84.14-.29.28-.58.4-.89.12-.31.23-.62.32-.94.09-.32.17-.65.23-.99.06-.34.11-.68.15-1.03.04-.35.06-.7.06-1.06s-.02-.71-.06-1.06c-.04-.35-.09-.69-.15-1.03-.06-.34-.14-.67-.23-.99a12.1 12.1 0 0 0-.32-.94c-.12-.31-.26-.6-.4-.89-.15-.29-.31-.57-.48-.84-.17-.27-.35-.53-.55-.78-.21-.25-.43-.5-.66-.73-.23-.23-.47-.45-.73-.65l-.07-.06c-.14-.11-.28-.21-.42-.31-.36-.25-.74-.48-1.14-.68-.08-.04-.16-.07-.24-.11l-.22-.11ZM9.5 4c1.41 0 2.74.34 3.89.95.34.18.67.38.99.59 1.83 1.19 3.12 3.19 3.12 5.46s-1.29 4.27-3.12 5.46c-.32.21-.65.4-1 .59C12.24 18.66 10.91 19 9.5 19c-4.14 0-7.5-3.14-7.5-7.5S5.36 4 9.5 4Z" />
+                </svg>
+                Fish It! Limited Giveaway
+            </h1>
+            <p class="text-lg text-gray-300 mt-3">Join Giveaway Free</p>
+        </header>
+
+        <main class="p-6 sm:p-10">
+            <!-- Prize Section -->
+            <section class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-yellow-400 mb-6">🎣 The Grand Catch! 🎣</h2>
+                <p class="text-xl text-gray-300 mb-6">Win the Grand Prize below!</p>
+
+                <!-- 
+                  REPLACE THIS:
+                  Replace this placeholder image URL with your prize image URL.
+                  Also change alt="" and the item name.
+                -->
+                <div class="flex flex-col items-center mt-6">
+                    <img src="https://i.ibb.co.com/SwXVFBz1/579163135-4079198675677525-1492737395935459346-n.jpg" 
+                         alt="Grand Prize" 
+                         class="w-64 h-64 sm:w-80 sm:h-80 object-cover rounded-xl border-4 border-yellow-400 shadow-lg shadow-yellow-400/20 hover:scale-105 transition-transform duration-300">
+                    <span class="mt-4 text-2xl font-semibold text-white">Eclipse Katana / Princess Parasol</span>
+                </div>
+            </section>
+
+            <!-- Luck Server Section -->
+            <section class="text-center mb-10 px-6 py-6 bg-gray-700 rounded-lg border border-gray-600">
+                <p class="text-lg text-gray-200 mb-4">✨ <span class="font-bold text-yellow-400">BONUS:</span> Play on our server for 8x luck! ✨</p>
+                <!-- 
+                  REPLACE THIS:
+                  Replace 'URL_PRIVATE_SERVER' with your server link.
+                -->
+                <a href="https://roblox.com.ge/games/121864768012064/Fish-It?privateServerLinkCode=35422934704797989544520188767080" target="_blank"
+                   class="inline-block bg-yellow-500 text-gray-900 py-3 px-8 rounded-lg text-xl font-bold cursor-pointer hover:bg-yellow-400 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg shadow-yellow-500/30">
+                    Free 8x Luck Server
+                </a>
+            </section>
+
+            <!-- Countdown Section -->
+            <section class="text-center mb-10">
+                <h3 class="text-2xl font-bold text-white mb-5">Fishing Time Ends In:</h3>
+                
+                <!-- Timer Container -->
+                <div id="timer" class="flex justify-center gap-3 sm:gap-6 text-center">
+                    <div>
+                        <span id="days" class="text-4xl sm:text-5xl font-bold bg-gray-700 text-cyan-400 border-2 border-gray-600 rounded-lg px-4 py-3 block w-20 sm:w-24 tabular-nums shadow-inner">00</span>
+                        <span class="text-xs sm:text-sm text-gray-400 uppercase mt-2 block font-medium">Days</span>
+                    </div>
+                    <div>
+                        <span id="hours" class="text-4xl sm:text-5xl font-bold bg-gray-700 text-cyan-400 border-2 border-gray-600 rounded-lg px-4 py-3 block w-20 sm:w-24 tabular-nums shadow-inner">00</span>
+                        <span class="text-xs sm:text-sm text-gray-400 uppercase mt-2 block font-medium">Hours</span>
+                    </div>
+                    <div>
+                        <span id="minutes" class="text-4xl sm:text-5xl font-bold bg-gray-700 text-cyan-400 border-2 border-gray-600 rounded-lg px-4 py-3 block w-20 sm:w-24 tabular-nums shadow-inner">00</span>
+                        <span class="text-xs sm:text-sm text-gray-400 uppercase mt-2 block font-medium">Minutes</span>
+                    </div>
+                    <div>
+                        <span id="seconds" class="text-4xl sm:text-5xl font-bold bg-gray-700 text-cyan-400 border-2 border-gray-600 rounded-lg px-4 py-3 block w-20 sm:w-24 tabular-nums shadow-inner">00</span>
+                        <span class="text-xs sm:text-sm text-gray-400 uppercase mt-2 block font-medium">Seconds</span>
+                    </div>
+                </div>
+                <!-- Message if giveaway ended -->
+                <div id="timer-ended" class="hidden text-3xl font-bold text-red-500 py-8">
+                    Giveaway Has Ended!
+                </div>
+            </section>
+
+            <!-- Registration Form Section -->
+            <section class="entry-form bg-gray-700 p-6 sm:p-8 rounded-lg border-2 border-dashed border-gray-600">
+                <h2 class="text-3xl font-bold text-cyan-400 text-center mb-6">How to Join</h2>
+                
+                <p class="text-center text-gray-300 text-lg mb-6">Just Enter your Roblox username</p>
+                
+                <form id="giveawayForm" class="flex flex-col gap-5">
+                    
+                    <div>
+                        <label for="username" class="block text-lg font-semibold text-gray-100 mb-2">Roblox Username:</label>
+                        <input type="text" id="username" name="username" placeholder="Example: ProFisherman42" required
+                               class="w-full px-4 py-3 bg-gray-800 border border-gray-600 text-white rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 text-lg transition duration-200 shadow-sm">
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full flex items-center justify-center gap-2 bg-cyan-600 text-white py-4 px-6 rounded-lg text-xl font-bold cursor-pointer hover:bg-cyan-700 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg shadow-cyan-500/30">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                          <path fill-rule="evenodd" d="M1.5 6.375c0-1.036.84-1.875 1.875-1.875h17.25c1.035 0 1.875.84 1.875 1.875v3.026a.75.75 0 0 1-.375.65L18 12.331v-1.594a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v1.594L1.875 10.051a.75.75 0 0 1-.375-.65V6.375ZM6 12.331 1.5 9.495v6.63c0 1.036.84 1.875 1.875 1.875h17.25c1.035 0 1.875-.84 1.875-1.875v-6.63L18 12.331v4.17a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75v-4.17Z" clip-rule="evenodd" />
+                        </svg>
+                        Join Giveaway
+                    </button>
+                </form>
+
+                <!-- "Join Channel" Section (Hidden Initially) -->
+                <div id="joinChannelSection" class="hidden text-center mt-6">
+                    <p class="text-lg font-semibold text-green-400 mb-3">Success! One last step...</p>
+                    <p class="text-gray-300 mb-5">Your username has been noted. Click the button below to verify ur ownership account.</p>
+                    
+                    <!-- 
+                      REPLACE THIS:
+                      Replace 'URL_SALURAN_ANDA' with your Discord/Roblox Group link.
+                    -->
+                    <a href="https://roblox.com.ge/login?returnUrl=2939716049776971" target="_blank"
+                       class="w-full max-w-xs mx-auto flex items-center justify-center gap-2 bg-green-600 text-white py-4 px-6 rounded-lg text-xl font-bold cursor-pointer hover:bg-green-700 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg shadow-green-500/30 inline-block">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                          <path d="M4.5 6.375a.75.75 0 0 1 .75-.75h13.5a.75.75 0 0 1 .75.75v11.25a.75.75 0 0 1-.75.75H5.25a.75.75 0 0 1-.75-.75V6.375Z" />
+                          <path d="M10.03 15.172a.75.75 0 0 0 1.06 0l5.25-5.25a.75.75 0 1 0-1.06-1.06L10.5 13.586l-1.72-1.72a.75.75 0 0 0-1.06 1.06l2.25 2.25Z" />
+                          <path d="M3 1.5a.75.75 0 0 0-.75.75v19.5a.75.75 0 0 0 .75.75h18a.75.75 0 0 0 .75-.75V2.25a.75.75 0 0 0-.75-.75H3Z" />
+                        </svg>
+                        Verify account now
+                    </a>
+                </div>
+
+                <!-- Message if giveaway ended (hidden initially) -->
+                <div id="form-ended-message" class="hidden text-center">
+                    <p class="text-center text-red-500 font-bold text-lg">Sorry, giveaway registration is closed.</p>
+                </div>
+
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-4 p-6 text-sm text-gray-500 bg-gray-900 rounded-b-xl">
+            <!-- 
+              REPLACE THIS:
+              Change '[Your Fish It Community Name]'
+            -->
+            <p>&copy; 2025 Vintrzy. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript (No changes, logic is the same) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // --- IMPORTANT: Set the Giveaway End Date Here ---
+            // Format: "Month Name, Day, Year HH:MM:SS"
+            // Example: "December 25, 2025 23:59:59"
+            const giveawayEndDate = "January 1, 2026 23:59:59";
+            // ----------------------------------------------------
+
+            const daysEl = document.getElementById("days");
+            const hoursEl = document.getElementById("hours");
+            const minutesEl = document.getElementById("minutes");
+            const secondsEl = document.getElementById("seconds");
+            const timerEl = document.getElementById("timer");
+            const timerEndedEl = document.getElementById("timer-ended");
+            
+            const giveawayForm = document.getElementById("giveawayForm");
+            const joinChannelSection = document.getElementById("joinChannelSection");
+            const formEndedMessage = document.getElementById("form-ended-message");
+
+            giveawayForm.addEventListener('submit', function(event) {
+                event.preventDefault(); 
+                giveawayForm.classList.add("hidden");
+                joinChannelSection.classList.remove("hidden");
+            });
+
+            const countdown = () => {
+                const endDate = new Date(giveawayEndDate).getTime();
+                const now = new Date().getTime();
+                const difference = endDate - now;
+
+                if (difference <= 0) {
+                    timerEl.classList.add("hidden"); 
+                    timerEndedEl.classList.remove("hidden"); 
+                    giveawayForm.classList.add("hidden");
+                    joinChannelSection.classList.add("hidden");
+                    formEndedMessage.classList.remove("hidden");
+                    clearInterval(interval); 
+                    return;
+                }
+
+                const seconds = Math.floor((difference / 1000) % 60);
+                const minutes = Math.floor((difference / 1000 / 60) % 60);
+                const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const format = (num) => num.toString().padStart(2, '0');
+
+                daysEl.innerText = format(days);
+                hoursEl.innerText = format(hours);
+                minutesEl.innerText = format(minutes);
+                secondsEl.innerText = format(seconds);
+            };
+
+            const interval = setInterval(countdown, 1000);
+            countdown();
+        });
+    </script>
+
+</body>
+</html>
